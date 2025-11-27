@@ -1,0 +1,355 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+body{
+    font-family: "Alegreya Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+    
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: "Alegreya", serif;
+    font-weight: 400;
+}
+
+
+
+.container{
+    width: 80%;
+    margin: auto;
+
+}
+li {
+    list-style-type: none;
+}
+
+
+
+
+/* NAVBAR + HOME SECTION */
+
+.home-section {
+   background-image: url(../images/drew-coffman-1872.jpg);
+   background-position: center;
+   background-size: cover;
+   height: 100vh;
+
+}
+
+.layer{
+    background-color: rgba(0, 0, 0, 0.2);
+    height: 100%;
+}
+
+.navbar{
+   
+    color: white;
+    display: flow-root;
+    padding-block: 20px;
+    padding-bottom: 60px;
+}
+
+.navbar img{ 
+    width: 15%;
+    float: left;
+}
+.navbar ul{
+
+    float: right;
+    padding-top: 15px;
+}
+.navbar ul li{
+    display: inline-block
+}
+
+.navbar ul li a{
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 18px;
+
+}
+
+.home-content {
+    text-align: center;
+    color: white;
+    padding-top: 80px;
+}
+
+.home-content p {
+
+    font-size: 24px;
+}
+
+.home-content h1{
+    font-size: 76px;
+    margin: 20px 0px ;
+}
+
+.home-button button{
+    padding: 20px 30px;
+    color: white;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-right: 10px;
+    border: 0;
+    background-color: rgb(129, 92, 37);
+    margin-top: 40px;
+}
+
+.home-button .bt-2 {
+    border: 2px solid white;
+    background-color: transparent;
+   
+}
+
+/* who we are section*/
+.who-we-are-section{
+padding-block: 100px;
+
+}
+
+.who-we-are-img img{
+    width: 100%;
+}
+.who-we-are-img{
+    width: 40%;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right:  50px;
+}
+
+.who-we-are-content{
+    width: 40%;
+    display: inline-block;
+    vertical-align: top;
+    padding-left: 40px;
+}
+.who-we-are-content p {
+    font-size: 20px;
+    color: #686868;
+    margin-bottom: 20px;
+}
+
+.who-we-are-icons li{
+    margin-bottom: 20px;
+}
+.who-we-are-content h2{
+    margin-bottom:18px;
+    font-size: 32px;
+    margin-top: 20px;
+}
+
+
+.who-we-are-content .icon-circle{
+
+    width: 40px;
+    height: 40px;
+    display: inline-block;
+    border-radius: 50%;
+    text-align: center;
+    padding-top: 5px;
+    border: 1px solid grey;
+    vertical-align: middle;
+    margin-right: 15px;
+}
+.who-we-are-content .span{
+    vertical-align: middle;
+    font-size: 18px;
+   
+}
+
+   /* Our location Section */
+
+.our-location-section{
+    padding-block: 100px;
+    background-color: rgb(227, 227, 227);
+    }
+    
+    .our-location-img img{
+        width: 100%;
+    }
+    .our-location-img{
+        width: 40%;
+        display: inline-block;
+        vertical-align: middle;
+        margin-left:  50px;
+    }
+    
+    .our-location-content{
+        width: 40%;
+        display: inline-block;
+        vertical-align: top;
+        padding-right: 40px;
+    }
+    .our-location-content p {
+        font-size: 20px;
+        color: #686868;
+        margin-bottom: 40px;
+        margin-top: 20px;
+    }
+    
+   .our-location-content h2{
+    margin-top: 40px;
+    font-size: 32px;
+
+   }
+
+/* Our Baking Section */
+
+.our-baking-section .container{
+display: flow-root;
+
+
+}
+
+
+
+.our-baking-section {
+    padding-block: 100px;
+}
+.our-baking-header {
+   text-align: center;
+    margin-bottom: 30px;
+}
+.our-baking-header h3{
+    font-size: 27px;
+    margin-bottom: 10px;
+
+}
+.our-baking-header p {
+    font-size: 18px;
+    
+}
+.baking-card {
+    float: left;
+    width: 33.33%;
+    padding: 10px;
+    text-align: center;
+
+}
+.baking-card img {
+    width: 100%;
+}
+
+
+
+    /* contact infotmation  */
+   
+   
+         
+    .contact-information-section{
+    padding-block: 100px;
+    
+    }
+    
+    .contact-information-img img{
+        width: 100%;
+    }
+    .contact-information-img{
+        width: 45%;
+        display: inline-block;
+        vertical-align: middle;
+        margin-left:  90px;
+    }
+    
+    .contact-information-content{
+        width: 45%;
+        display: inline-block;
+        vertical-align: top;
+        padding-right: 50px;
+    }
+    .contact-information-content p {
+        font-size: 20px;
+        color: #686868;
+        margin-bottom: 20px;
+    }
+    
+    .contact-information-icons li{
+        margin-bottom: 20px;
+    }
+    .contact-information-content h2{
+        margin-bottom:18px;
+        font-size: 32px;
+        margin-top: 20px;
+    }
+    
+    
+    .contact-information-content .icon-circle{
+    
+        width: 40px;
+        height: 40px;
+        display: inline-block;
+        border-radius: 50%;
+        text-align: center;
+        padding-top: 5px;
+        border: 1px solid grey;
+        vertical-align: middle;
+        margin-right: 15px;
+        background-color: peru;
+
+    }
+    .contact-information-content .span{
+        vertical-align: middle;
+        font-size: 18px;
+       
+    }
+    
+     /* upper footer section  */
+
+    .upper-footer-section {
+        background-color: rgb(77, 77, 77);
+        color: white;
+        display: flow-root;
+        padding-block: 100px;
+    }
+    .upper-footer-section .blog{
+        float: left;
+        width: 25%;
+        padding: 15px;
+    }
+.blog h4{
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+.blog p {
+    margin-bottom: 20px;
+}
+.blog li {
+    display: flow-root;
+    margin-bottom: 20px;
+    border-bottom: 1px solid gray;
+    padding-bottom: 10px;
+    display: flow-root;
+}
+
+.blog li img {
+    float: left;
+    margin-right: 10px;
+}
+.myMap{
+    background-image: url(../images/Icons/map.png);
+background-repeat: no-repeat;
+
+}
+.lower-footer{
+    background-color: rgb(60, 60, 60);
+    color: white;
+    text-align: center;
+    padding-block: 80px;
+}
+.bakery-logo{
+    width: 15%;
+}
+.lower-footer p {
+    margin-bottom: 20px;
+}
